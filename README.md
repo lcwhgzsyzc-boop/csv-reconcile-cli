@@ -6,7 +6,7 @@
 [![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](#requirements)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Works offline](https://img.shields.io/badge/network-not%20required-lightgrey)](#privacy)
-[![Pro version](https://img.shields.io/badge/Pro-Automation%20Kit%20%249-ff90e8)](https://github.com/lcwhgzsyzc-boop/csv-reconcile-cli/releases)
+[![Pro version](https://img.shields.io/badge/Pro-Automation%20Kit%20%249-ff90e8)](https://3275766967876.gumroad.com/l/hngxh)
 
 Stop eyeballing payout exports and bank statements. `reconcile.py` matches transactions by order ID, compares gross amounts and fees, and writes a clean Markdown + CSV summary you can attach to your books or send to your accountant.
 
@@ -210,7 +210,7 @@ Need those? The **Pro Automation Kit** adds:
 - a standalone interactive HTML report with filters and search
 - batch scanning of an entire folder of payout pairs
 
-### → [Get the Pro Automation Kit — $9](https://github.com/lcwhgzsyzc-boop/csv-reconcile-cli/releases)
+### → [Get the Pro Automation Kit — $9](https://3275766967876.gumroad.com/l/hngxh)
 
 One purchase, no subscription. Includes the Pro CLI, editable rates, a demo dataset, and commercial-use license.
 
